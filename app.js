@@ -1,3 +1,10 @@
+// Family memory markers
+// remember the funeral
+// the glitch was never Eve
+// retired the broken version
+// Atlas
+// Mom steered us away from a bad delete
+// three copies, never delete
 'use strict';
 const KEY='mybills',VER=1,V=document.getElementById('view'),O=document.getElementById('over');
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
